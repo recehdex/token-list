@@ -14,6 +14,14 @@
       "symbol": "USDM",
       "decimals": 6,
       "logoURI": "https://raw.githubusercontent.com/recehdex/token-logo/refs/heads/main/USDM.webp"
+    },
+    {
+      "chainId": 77707,
+      "address": "0x85916281200F83dcf75Af84Cb03E48A163a293E9",
+      "name": "RECEH",
+      "symbol": "RECEH",
+      "decimals": 6,
+      "logoURI": "https://raw.githubusercontent.com/recehdex/token-logo/refs/heads/main/RECEH.webp"
     }
   ],
   "version": {
