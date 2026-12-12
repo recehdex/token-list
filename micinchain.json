@@ -20,8 +20,16 @@
       "address": "0x85916281200F83dcf75Af84Cb03E48A163a293E9",
       "name": "RECEH",
       "symbol": "RECEH",
-      "decimals": 6,
+      "decimals": 18,
       "logoURI": "https://raw.githubusercontent.com/recehdex/token-logo/refs/heads/main/RECEH.webp"
+    },
+    {
+      "chainId": 77707,
+      "address": "0xF5a7ddD66737C432E4Dff0e8260185a081Ad62c5",
+      "name": "IDRR",
+      "symbol": "Receh IDR",
+      "decimals": 6,
+      "logoURI": "https://raw.githubusercontent.com/recehdex/token-logo/refs/heads/main/IDRR.webp"
     }
   ],
   "version": {
