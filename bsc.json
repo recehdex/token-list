@@ -113,14 +113,6 @@
     },
     {
       "chainId": 56,
-      "address": "0xCae117ca6Bc8A341D2E7207F30E180f0e5618B9D",
-      "name": "ARK",
-      "symbol": "ARK",
-      "decimals": 18,
-      "logoURI": "https://bscscan.com/token/images/ark_32.svg"
-    },
-    {
-      "chainId": 56,
       "address": "0xD512056cEEDfFA2c225fB0A2272dc243Ec09B984",
       "name": "Porang Token",
       "symbol": "PORANG",
