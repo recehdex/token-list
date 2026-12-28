@@ -102,6 +102,14 @@
       "symbol": "HOKI",
       "decimals": 18,
       "logoURI": "https://raw.githubusercontent.com/recehdex/token-logo/refs/heads/main/HOKI.webp"
+    },
+    {
+      "chainId": 56,
+      "address": "0x2AbE412185365e04BA3998C894Fc616Ee58E8b89",
+      "name": "Vestria",
+      "symbol": "VRIA",
+      "decimals": 18,
+      "logoURI": "https://vestrionis.io/vestria-icon-512.png"
     }
   ],
   "version": {
